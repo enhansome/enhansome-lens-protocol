@@ -154,7 +154,7 @@
                 "open_issues": 0,
                 "owner": "use-lens",
                 "repo": "use-lens",
-                "stars": 50,
+                "stars": 49,
                 "topics": [
                   "graphql",
                   "lens-protocol",
@@ -350,7 +350,7 @@
                 "open_issues": 1,
                 "owner": "thirdweb-example",
                 "repo": "lens",
-                "stars": 45,
+                "stars": 44,
                 "topics": [
                   "lens-protocol"
                 ]
@@ -686,7 +686,7 @@
                 "open_issues": 8,
                 "owner": "slymnoyann",
                 "repo": "hey.xyz",
-                "stars": 29333,
+                "stars": 29328,
                 "topics": [
                   "blockchain",
                   "crypto",
@@ -723,7 +723,7 @@
                 "open_issues": 38,
                 "owner": "tapexyz",
                 "repo": "tape",
-                "stars": 4445,
+                "stars": 4442,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:34.844Z"
@@ -744,7 +744,7 @@
                 "open_issues": 4,
                 "owner": "unavi-xyz",
                 "repo": "unavi",
-                "stars": 118,
+                "stars": 117,
                 "topics": [
                   "3d",
                   "bevy",
@@ -1379,7 +1379,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:06:37.632Z",
+    "last_updated": "2026-11-28T17:41:29.924Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Lens Protocol projects, resources, libraries, tools and more",
@@ -1391,7 +1391,7 @@
       "open_issues": 0,
       "owner": "juancito-dev",
       "repo": "awesome-lens-protocol",
-      "stars": 230,
+      "stars": 229,
       "topics": [
         "awesome",
         "awesome-list",

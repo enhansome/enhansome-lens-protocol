@@ -56,7 +56,7 @@
 ### Starter Kits
 
 * [daoleno/lenskit](https://github.com/daoleno/lenskit) ⭐ 66 | 🐛 1 | 🌐 TypeScript | 📅 2024-01-05 - Starter kit by daoleno.
-* [thirdweb-example/lens](https://github.com/thirdweb-example/lens) ⭐ 45 | 🐛 1 | 🌐 TypeScript | 📅 2024-04-12 - Starter kit for using Lens Protocol with the thirdweb SDK.
+* [thirdweb-example/lens](https://github.com/thirdweb-example/lens) ⭐ 44 | 🐛 1 | 🌐 TypeScript | 📅 2024-04-12 - Starter kit for using Lens Protocol with the thirdweb SDK.
 * [lens-xmtp-push-expo-typescript-template](https://github.com/desoul-labs/lens-xmtp-push-expo-typescript-template) ⚠️ Archived - An Expo template for building Web3 social apps integrated with Lens Protocol, XMTP, and Push Protocol (EPNS).
 
 ### Modules
@@ -102,9 +102,9 @@
 
 > Add `lensprotocol` or `lens-protocol` tag to the repository for easy discoverability
 
-* [Hey](https://github.com/heyverse/hey) ⭐ 29,333 | 🐛 8 | 🌐 TypeScript | 📅 2026-09-06 - Decentralized and permissionless social media app.
-* [Lenstube](https://github.com/lenstube-xyz/lenstube) ⭐ 4,445 | 🐛 38 | 🌐 TypeScript | 📅 2026-05-23 - Decentralized video-sharing social media platform.
-* [Wired](https://github.com/wired-labs/wired) ⭐ 118 | 🐛 4 | 🌐 Rust | 📅 2026-11-23 - An open and decentralized web-based metaverse platform.
+* [Hey](https://github.com/heyverse/hey) ⭐ 29,328 | 🐛 8 | 🌐 TypeScript | 📅 2026-09-06 - Decentralized and permissionless social media app.
+* [Lenstube](https://github.com/lenstube-xyz/lenstube) ⭐ 4,442 | 🐛 38 | 🌐 TypeScript | 📅 2026-05-23 - Decentralized video-sharing social media platform.
+* [Wired](https://github.com/wired-labs/wired) ⭐ 117 | 🐛 4 | 🌐 Rust | 📅 2026-11-23 - An open and decentralized web-based metaverse platform.
 * [World ID Lens](https://github.com/worldcoin/world-id-lens) ⚠️ Archived - Human verification for Lens Protocol with World ID.
 * [Focalize](https://github.com/FocalizeApp/focalize-extension) ⭐ 45 | 🐛 1 | 🌐 Svelte | 📅 2025-12-15 - Quickly posting to Lens Protocol.
 * [Rally](https://github.com/rallydotfm/rally) ⭐ 45 | 🐛 3 | 🌐 TypeScript | 📅 2023-05-31 - Voice-based social app. Gather together to share, listen, learn and talk together in real time.
@@ -183,4 +183,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
