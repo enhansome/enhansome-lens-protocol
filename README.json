@@ -87,7 +87,7 @@
                 "id": 572127668,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T13:44:20Z",
+                "last_commit": "2026-11-30T20:40:13Z",
                 "open_issues": 16,
                 "owner": "lens-protocol",
                 "repo": "lens-sdk",
@@ -723,7 +723,7 @@
                 "open_issues": 38,
                 "owner": "tapexyz",
                 "repo": "tape",
-                "stars": 4443,
+                "stars": 4442,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:34.844Z"
@@ -1379,7 +1379,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:03:14.928Z",
+    "last_updated": "2026-11-30T22:48:15.213Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Lens Protocol projects, resources, libraries, tools and more",
