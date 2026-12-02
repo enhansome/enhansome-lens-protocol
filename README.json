@@ -49,7 +49,7 @@
                 "open_issues": 9,
                 "owner": "lens-protocol",
                 "repo": "core",
-                "stars": 2837,
+                "stars": 2838,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:34.844Z"
@@ -87,7 +87,7 @@
                 "id": 572127668,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T20:40:13Z",
+                "last_commit": "2026-12-02T06:24:29Z",
                 "open_issues": 16,
                 "owner": "lens-protocol",
                 "repo": "lens-sdk",
@@ -686,7 +686,7 @@
                 "open_issues": 8,
                 "owner": "slymnoyann",
                 "repo": "hey.xyz",
-                "stars": 29329,
+                "stars": 29326,
                 "topics": [
                   "blockchain",
                   "crypto",
@@ -740,7 +740,7 @@
                 "id": 439941628,
                 "language": "Rust",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-23T22:56:38Z",
+                "last_commit": "2026-12-01T02:44:29Z",
                 "open_issues": 4,
                 "owner": "unavi-xyz",
                 "repo": "unavi",
@@ -1379,7 +1379,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:48:15.213Z",
+    "last_updated": "2026-12-02T07:07:17.170Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Lens Protocol projects, resources, libraries, tools and more",
